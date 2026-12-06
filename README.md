@@ -79,4 +79,4 @@ Cada módulo tiene una sola responsabilidad. El gestor recibe el repositorio com
 
 | Documento | Contenido |
 |---|---|
-| `docs/matriz-calidad.md` | Usuarios, requisitos, riesgos, atributos ISO/IEC 25010, matriz de calidad, criterios de aceptación y reglas del dictamen |
+| `docs/matriz-calidad.md` | Usuarios, requisitos, riesgos, atributos ISO/IEC 25010, matriz de calidad, criterios de aceptación y reglas del dictamen |# vvsU4
