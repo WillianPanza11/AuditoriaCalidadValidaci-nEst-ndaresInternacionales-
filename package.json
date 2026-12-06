@@ -1,0 +1,22 @@
+{
+    "name": "vvs-u4-gestor-tareas",
+    "version": "1.0.0",
+    "description": "Gestor de tareas de línea de comandos evaluado con ISO/IEC 25010 e ISO/IEC/IEEE 29119 (VVS - Unidad 4)",
+    "main": "src/gestor.js",
+    "scripts": {
+        "test": "vitest run --reporter=verbose",
+        "start": "node src/cli.js",
+        "coverage": "vitest run --coverage"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@vitest/coverage-v8": "^4.1.12",
+        "vitest": "^4.1.12"
+    },
+    "type": "module",
+    "engines": {
+        "node": ">=20.19"
+    }
+}
